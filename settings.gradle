@@ -18,4 +18,3 @@ dependencyResolutionManagement {
 }
 rootProject.name = "SpeakGPT"
 include ':app'
-include ':teslasoft-id'

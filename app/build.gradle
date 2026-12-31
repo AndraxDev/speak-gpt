@@ -82,7 +82,7 @@ dependencies {
     implementation 'androidx.security:security-crypto-ktx:1.1.0'
     implementation 'com.google.mlkit:language-id:17.0.6'
     implementation 'cat.ereza:customactivityoncrash:2.4.0'
-    implementation 'org.conscrypt:conscrypt-android:2.8.0'
+    implementation 'org.conscrypt:conscrypt-android:2.9.0'
     implementation 'com.aallam.ktoken:ktoken:0.4.0'
     implementation 'androidx.core:core-splashscreen:1.2.0'
     implementation 'com.github.QWEA0:liquidglass:v2.0.10'
@@ -95,5 +95,5 @@ dependencies {
         exclude group: 'org.jetbrains', module: 'annotations'
     }
 
-    implementation project(path: ':teslasoft-id')
+    implementation 'org.teslasoft.core.auth:teslasoft-id:1.5.4'
 }

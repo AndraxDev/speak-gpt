@@ -1,8 +1,18 @@
 # SpeakGPT
 
+> [!CAUTION]
+>
+> This project has been discontinued because Google decided to fight with open and independent indie developers. Starting from January 2027 you'll not be able to install software from third-party sources regardless of how old your smartphone or which Android version you have. Android is no longer open-source. Now it is a walled garden like iPhone. However, I'll still maintain the source code and issue minor security patches in case you want to use the source code.
+>
+> I would lime to thank everyone who supported and participated in the project during the last 3 years.
+> 
+> SpeakGPT Web remains untouched and these changes do not touch the development cycle of web version.
+
 <img src="https://assistant.teslasoft.org/SPEAKGPT_BANNER_ANDROID.png" style="width: 100%;"/>
 
 SpeakGPT is an advanced and highly intuitive open-source AI assistant that utilizes the powerful large language models (LLM) to provide you with unparalleled performance and functionality. Officially it supports GPT models, LLAMA, MIXTRAL, GEMMA, Gemini (regular and pro) Vision, DALL-E and other models.
+
+![Engraved by Google](android-is-no-longer-open-source.png)
 
 > [!NOTE]
 > 

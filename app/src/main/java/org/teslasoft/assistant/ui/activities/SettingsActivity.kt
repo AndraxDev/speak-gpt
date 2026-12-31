@@ -61,8 +61,8 @@ import org.teslasoft.assistant.ui.fragments.dialogs.SystemMessageDialogFragment
 import org.teslasoft.assistant.ui.fragments.dialogs.VoiceSelectorDialogFragment
 import org.teslasoft.assistant.util.WindowInsetsUtil
 import org.teslasoft.core.auth.AccountSyncListener
-import org.teslasoft.core.auth.client.SettingsListener
-import org.teslasoft.core.auth.client.SyncListener
+import org.teslasoft.core.auth.client.DownloadListener
+import org.teslasoft.core.auth.client.UploadListener
 import org.teslasoft.core.auth.client.TeslasoftIDClient
 import org.teslasoft.core.auth.widget.TeslasoftIDCircledButton
 import java.util.EnumSet
@@ -228,9 +228,9 @@ class SettingsActivity : FragmentActivity() {
         override fun onCancel() { /* unused */ }
     }
 
-    private var settingsListener: SettingsListener = object : SettingsListener { /* default */ }
+    private var downloadListener: DownloadListener = object : DownloadListener { /* default */ }
 
-    private var syncListener: SyncListener = object : SyncListener { /* default */ }
+    private var uploadListener: UploadListener = object : UploadListener { /* default */ }
 
     private var accountSyncListener: AccountSyncListener = object : AccountSyncListener {
         override fun onAuthFinished(name: String, email: String, isDev: Boolean, token: String) {
@@ -328,10 +328,9 @@ class SettingsActivity : FragmentActivity() {
         ttsEngine = preferences?.getTtsEngine() ?: "google"
 
         initTeslasoftID()
-
         reloadAmoled()
 
-        teslasoftIDClient = TeslasoftIDClient(this, "B7:9F:CB:D0:5C:69:1D:C7:DD:5C:36:50:64:1E:9B:32:00:CA:11:41:47:ED:F1:D9:64:86:2A:CA:49:CD:65:25", "d07985975904997990790c2e5088372a", "org.teslasoft.assistant", settingsListener, syncListener)
+        teslasoftIDClient = TeslasoftIDClient(this, "B7:9F:CB:D0:5C:69:1D:C7:DD:5C:36:50:64:1E:9B:32:00:CA:11:41:47:ED:F1:D9:64:86:2A:CA:49:CD:65:25", "d07985975904997990790c2e5088372a", "org.teslasoft.assistant", downloadListener, uploadListener)
 
         val t1 = Thread {
             createFragments1()
