@@ -5,7 +5,7 @@
 > This project has been discontinued because Google decided to fight with open and independent indie developers. Starting from January 2027 you'll not be able to install software from third-party sources regardless of how old your smartphone or which Android version you have. Android is no longer open-source. Now it is a walled garden like iPhone. However, I'll still maintain the source code and issue minor security patches in case you want to use the source code.
 >
 > I would lime to thank everyone who supported and participated in the project during the last 3 years.
-> 
+>
 > SpeakGPT Web remains untouched and these changes do not touch the development cycle of web version.
 
 <img src="https://assistant.teslasoft.org/SPEAKGPT_BANNER_ANDROID.png" style="width: 100%;"/>
@@ -15,8 +15,8 @@ SpeakGPT is an advanced and highly intuitive open-source AI assistant that utili
 ![Engraved by Google](android-is-no-longer-open-source.png)
 
 > [!NOTE]
-> 
-> This project was a part of my Bachelor Thesis. Attribution is required to use this work. Copyright (c) 2023-2026 Dmytro Ostapenko. All rights reserved.
+>
+> This project was a part of my Bachelor Thesis. Attribution is required to use this work. Copyright © 2023-2027 Dmytro Ostapenko. All rights reserved.
 >
 > Cite as: Dmytro Ostapenko (2024), "Review Program Automation Using Copilot Services" Bachelor Thesis, Technical University of Košice, 2024.
 
@@ -53,13 +53,6 @@ GitHub Repo: [Click here](https://github.com/AndraxDev/speak-gpt-web)
 
 SpeakGPT does not support Google API keys directly, but you cen still use Google Gemini using OpenRouter API. More info at [OpenRouter Models](https://openrouter.ai/docs#models).
 
-## For those not-far people who want to use something for free making low or no effort.
-
-> [!WARNING]
-> 
-> Remember that free cheese could be only in a mousetrap. THIS APP IS OPEN-SOURCE CLIENT PROVIDED AS IS. ITSELF IT DOES NOT PROVIDE COMPLETELY FREE ACCESS TO THE PREMIUM FEATURES OF API PROVIDERS (LIKE FLAGSHIP AI MODELS AND SPECIAL FEATURES). IF YOU COME HERE TO USE OTHER'S WORK FOR FREE AND WITHOUT A CREDIT, IT'S BETTER YOU SKIP THIS APP AND LOOK FOR SOMETHING ELSE. I WILL NOT RESPOND TO YOUR "INCORRECT API KEY, WHY THIS APP REDIRECTS ME TO THE EXTERNAL SITE FOR API KEY?" QUESTIONS. THANK YOU FOR UNDERSTANDING.
-> All other adequate people are welcome.
-
 ## API providers supported
 
 - OpenAI (Full support)
@@ -69,7 +62,7 @@ SpeakGPT does not support Google API keys directly, but you cen still use Google
 - Other (must be tested by community, don't be shy and provide your feedback)
 
 > [!NOTE]
-> 
+>
 > To change your API provider, go to Settings and select the API endpoint. You can also add your custom API provider.
 
 ## Basic features
@@ -107,7 +100,7 @@ SpeakGPT does not support Google API keys directly, but you cen still use Google
 
 ## API key safety:
 
-SpeakGPT uses OpenAI API to provide you with the best experience. Using API-keys is more secure than using your username/password. Your personal info can't be obtained using API key. OpenAI provides cheap API access to their services. Your API key is stored locally on your device and is not shared with anyone. SpeakGPT does not collect any personal data. SpeakGPT is open-source and you can check the code yourself. Each release of SpeakGPT is checked using VirusTotal.
+SpeakGPT uses OpenAI API to provide you with the best experience. Using API-keys is more secure than using your username/password. Your personal info can't be obtained using API key. OpenAI provides cheap API access to their services. Your API key is stored locally on your device and is not shared with anyone. SpeakGPT does not collect any personal data. SpeakGPT is open-source, and you can check the code yourself. Each release of SpeakGPT is checked using VirusTotal.
 If you have any privacy or security concerns you can either [revoke your API key](https://platform.openai.com/account/api-keys) or use a separate API key for SpeakGPT.
 
 To secure your API key perform the following steps:
@@ -118,7 +111,7 @@ To secure your API key perform the following steps:
 4. If you have any concerns you can revoke your API key
 
 > Why do we obfuscate our code in production releases?
-> 
+>
 > Obfuscation and resources shrinking allows us to optimize app size, its performance, and secure it against reverse engineering or tamper and make sure your credentials like API keys in a safe place. You can request an unobfuscated build or compile it by self to make sure our app is safe.
 
 
@@ -127,7 +120,7 @@ To secure your API key perform the following steps:
 > BE AWARE OF MALWARE! You are allowed to compile SpealGPT and modify it but be very careful when someone offers you to install their build. Such build may contain malware. Official builds do not contain malware and are checked by more than 60 different antivirus engines using VirusTotal. You can find VirusTotal report for each release and compare the hash of the binary files.
 
 
-> Developer identity
+> Developer identity (GDPR-compliant personal data processor within EU)
 >
 > Developer name: Dmytro Ostapenko (AndraxDev)\
 > Contact: dostapenko82@gmail.com, +421951829517\
@@ -147,7 +140,7 @@ To secure your API key perform the following steps:
 ## License
 
 ```
-Copyright (c) 2023-2026 Dmytro Ostapenko. All rights reserved.
+Copyright (c) 2023-2027 Dmytro Ostapenko. All rights reserved.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
